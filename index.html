@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GGNades Studio</title>
+<meta name="description" content="GGNades Studio is the internal desktop publishing tool of the GGNades Counter-Strike 2 utility channels.">
+<style>
+  :root { color-scheme: light dark; --fg: #1d1f23; --muted: #5b616b; --line: #d9dce1; --bg: #ffffff; --accent: #b5462a; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e6e7ea; --muted: #a2a7b0; --line: #353a42; --bg: #15171a; --accent: #e07a5a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 1.25rem; margin-bottom: 2rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -.01em; }
+  h2 { font-size: 1.15rem; margin: 2.25rem 0 .5rem; }
+  p, ul { margin: 0 0 1rem; }
+  li { margin-bottom: .35rem; }
+  .lead { color: var(--muted); margin: 0; }
+  a { color: var(--accent); }
+  nav { margin-top: 1rem; display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: .95rem; }
+  footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1.25rem; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>GGNades Studio</h1>
+  <p class="lead">Internal publishing tool of the GGNades Counter-Strike&nbsp;2 utility channels</p>
+  <nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</header>
+
+<h2>What GGNades Studio is</h2>
+<p>GGNades Studio is a private Windows desktop application. The GGNades team uses it to produce short educational videos about Counter-Strike&nbsp;2 utility (smokes, flashes and molotovs) and to publish them on the team's own channels in English, German and Russian.</p>
+<p>The application is used only internally by the GGNades team. It is not sold, distributed or offered to the public, and there is no public sign-up. Only the GGNades team's own accounts can be connected to it.</p>
+
+<h2>Why it connects to a Google account</h2>
+<p>GGNades Studio uses the YouTube API Services to publish finished videos on the three GGNades YouTube channels (English, German, Russian). When a team member connects a channel, Google asks for consent to the following access:</p>
+<ul>
+  <li><strong>Upload videos</strong> (<code>youtube.upload</code>): upload a finished video with its title, description, language and privacy setting.</li>
+  <li><strong>View the YouTube account</strong> (<code>youtube.readonly</code>): confirm that the connected channel is the intended GGNades channel, and check the processing and publication status of the uploaded videos.</li>
+  <li><strong>Manage YouTube videos</strong> (<code>youtube.force-ssl</code>): set the custom thumbnail and publish or schedule the team's own uploaded videos at the time the team approved.</li>
+</ul>
+<p>Every upload and every publication time is approved by a team member in the application before anything is sent to YouTube. GGNades Studio does not delete or replace existing videos, does not post comments, and does not access viewers' data.</p>
+
+<h2>Your data</h2>
+<p>The <a href="privacy.html">Privacy Policy</a> describes exactly which Google user data the application accesses and stores, where it is stored, and how access is revoked. The application uses YouTube API Services. By using it, users agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see our <a href="terms.html">Terms of Service</a>.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:ggnades.media@gmail.com">ggnades.media@gmail.com</a></p>
+
+<footer>
+  GGNades Studio · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a><br>
+  YouTube is a trademark of Google LLC. GGNades Studio is not affiliated with or endorsed by Google or Valve.
+</footer>
+</main>
+</body>
+</html>
